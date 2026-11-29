@@ -1,0 +1,17 @@
+# Co-author names in publications link to these pages.
+# Keys are lowercase last names; firstname lists the variants used in papers.bib.
+"mylonas":
+  - firstname: ["Dimitris", "D."]
+    url: https://cones2words.sites.northeastern.edu/our-team/
+
+"koliousis":
+  - firstname: ["Alexandros", "A."]
+    url: https://cones2words.sites.northeastern.edu/our-team/
+
+"sinkeviciute":
+  - firstname: ["Akvile", "A."]
+    url: https://cones2words.sites.northeastern.edu/our-team/
+
+"stutters":
+  - firstname: ["Jonathan", "J.", "Jon"]
+    url: https://cones2words.sites.northeastern.edu/our-team/

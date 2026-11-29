@@ -1,0 +1,9 @@
+# Social links shown on the about page, in this order.
+# See https://github.com/george-gca/jekyll-socials for all supported keys.
+cv_pdf: /assets/rendercv/rendercv_output/Rafique_Ahmed_CV.pdf # generated from _data/cv.yml by the "Render a CV" workflow
+email: ahmed.rafi@nulondon.ac.uk
+scholar_userid: J1YzdXUAAAAJ
+orcid_id: 0009-0003-0903-4477
+github_username: RafiqueA03
+linkedin_username: rafique-a-982a77188
+# rss_icon: true # uncomment to show an RSS icon

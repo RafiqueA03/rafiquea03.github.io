@@ -1,0 +1,153 @@
+cv:
+  name: Rafique Ahmed
+  headline: PhD Student in Computer Vision & Colour Science
+  email: ahmed.rafi@nulondon.ac.uk
+  location: London, United Kingdom
+  website: https://rafiquea03.github.io
+
+  social_networks:
+    - network: ORCID
+      username: 0009-0003-0903-4477
+    - network: Google Scholar
+      username: J1YzdXUAAAAJ
+    - network: GitHub
+      username: RafiqueA03
+    - network: LinkedIn
+      username: rafique-a-982a77188
+
+  sections:
+    Education:
+      - institution: Northeastern University London & University of Kent
+        location: London, United Kingdom
+        url: https://www.nulondon.ac.uk/
+        area: Computer Science
+        studyType: PhD
+        start_date: 2025
+        end_date: present
+        highlights:
+          - "Thesis: Multilingual Colour Naming Systems with Multi-Modal Deep Learning"
+          - Northeastern University London PhD scholarship
+
+      - institution: NTNU (Norway) & Université Jean Monnet (France)
+        location: Norway & France
+        area: Computational Colour and Spectral Imaging (COSI)
+        studyType: Erasmus Mundus Joint Master's
+        start_date: 2022
+        end_date: 2024
+        highlights:
+          - Erasmus Mundus Joint Masters Degree (EMJMD) scholarship
+          - "Thesis: Sensor distance learning for cross-camera colour constancy"
+
+      - institution: Mehran University of Engineering and Technology (MUET)
+        location: Jamshoro, Pakistan
+        area: Electronic Engineering
+        studyType: BE
+        start_date: 2017
+        end_date: 2021
+        highlights:
+          - "Final-year project (funded by IGNITE): railway track fault detection with a solar-powered vehicle"
+
+    Experience:
+      - company: Northeastern University London — Cones-to-Words project
+        url: https://cones2words.sites.northeastern.edu/
+        position: Part-time Student Research Assistant (Mobile & Web Development)
+        location: London, United Kingdom
+        start_date: 2026-03
+        end_date: 2026-05
+        highlights:
+          - Built a mobile-responsive interface for the [Colour Spinner](https://colornaming.net/spinner/) demo.
+          - Worked on cross-linguistic colour naming within the Cones-to-Words project.
+
+      - company: Laboratoire Hubert Curien — EU PREMIERE project
+        url: https://premiere-project.eu/
+        position: Research Engineer
+        location: Saint-Étienne, France
+        start_date: 2024-07
+        end_date: 2025-05
+        highlights:
+          - Developed video-processing tools served through a Flask API.
+          - Addressed complex-scene challenges in dance and theatre footage, including occlusion and low light.
+
+      - company: Laboratoire Hubert Curien
+        position: Master's Thesis Intern — Cross-camera colour constancy
+        location: Saint-Étienne, France
+        start_date: 2024-01
+        end_date: 2024-06
+        highlights:
+          - Developed sensor-invariant colour constancy methods.
+          - Designed a contrastive-learning loss to train an auto-encoder model.
+          - Built and deployed an [interactive web demo](https://icip25crosscameracolorconstancy.netlify.app/) of the full pipeline.
+
+      - company: Laboratoire Hubert Curien
+        position: Summer Intern — Comparison of colour constancy approaches
+        location: Saint-Étienne, France
+        start_date: 2023-05
+        end_date: 2023-07
+        highlights:
+          - Researched ground-truth generation techniques from raw images.
+          - Evaluated and compared colour constancy models on the generated ground truth.
+
+    Teaching:
+      - bullet: "**Graduate Teaching Assistant**, [LDSCI6210 Machine Learning and Data Mining I](https://rafiquea03.github.io/teachings/ldsci6210-machine-learning/), Northeastern University London (Autumn 2026). Lectures on decision trees, CNNs and ML research; labs on clustering, neural networks, trees and CNNs; exam marking."
+
+    Publications:
+      - title: "From Words to Hues: How LLM Representations Align with Human Colour-Naming Geometry"
+        authors:
+          - "**Rafique Ahmed**"
+          - Dimitris Mylonas
+          - Giovanni Luca Masala
+          - Alexandros Koliousis
+        journal: EACL 2027 (Main Conference), to appear
+        date: 2027
+
+      - title: "Colour in Translation: Data, Models, and Benchmarking for Cross-Linguistic Colour Naming"
+        authors:
+          - Dimitris Mylonas
+          - "**Rafique Ahmed**"
+          - Akvile Sinkeviciute
+          - Alexandros Koliousis
+        doi: 10.1145/3772318.3791626
+        journal: CHI 2026
+        date: 2026-04
+
+      - title: Sensor Distance Learning for Cross-Camera Color Constancy
+        authors:
+          - "**Rafique Ahmed**"
+          - Damien Muselet
+          - Philippe Colantoni
+          - Alain Trémeau
+        journal: IEEE ICIP 2025
+        date: 2025-09
+
+      - title: Knee Osteoarthritis Analysis Using Deep Learning and XAI on X-rays
+        authors:
+          - "**Rafique Ahmed**"
+          - Ali Shariq Imran
+        journal: IEEE Access 12
+        date: 2024
+
+    Presentations:
+      - bullet: "**Colour Spinner: An Interactive System for Cross-Linguistic Colour Naming Exploration.** Poster, 28th Symposium of the International Colour Vision Society (ICVS 2026), Brighton, UK, 15 Aug 2026."
+      - bullet: "**Colour Space Choice Influences the Need for Learned Representations in Colour Naming.** Late-breaking poster, London Imaging Meeting (LIM 2026), London, UK, Jun 2026."
+      - bullet: "**Colour Understanding in AI Models.** Invited talk, ISCC Fluorescent Fridays: Colournamers Linking Vision and Speech (virtual), 20 Feb 2026."
+
+    Honours and Scholarships:
+      - bullet: "W.D. Wright and Palmer Award, Colour Group of Great Britain (2026)"
+      - bullet: "ICVS Travel Award, International Colour Vision Society (2026)"
+      - bullet: "Northeastern University London PhD Scholarship (2025)"
+      - bullet: "Erasmus Mundus Joint Master's Degree (EMJMD) Scholarship (2022)"
+
+    Service:
+      - bullet: "Reviewer, *Color Research & Application* (Wiley)"
+      - bullet: "Reviewer, International Conference on Artificial Intelligence, Computer, Data Sciences, and Applications (ACDSA 2027)"
+      - bullet: "Sindhi translation of the [Colour Naming](https://colornaming.net/) online experiment"
+
+    Skills and Languages:
+      - label: Programming
+        details: Python, MATLAB, LaTeX
+      - label: Deep learning
+        details: PyTorch, TensorFlow, Hugging Face Transformers, nnsight / NDIF (LLM interpretability)
+      - label: Vision & tools
+        details: OpenCV, SciPy, Flask, Git
+      - label: Languages
+        details: Sindhi (native), English (C1 understanding & speaking, B2 writing)

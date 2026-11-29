@@ -1,0 +1,25 @@
+"EACL":
+  color: "#c0392b"
+"CHI":
+  url: https://dl.acm.org/conference/chi
+  color: "#0055a4"
+"ICIP":
+  color: "#00629b"
+"IEEE Access":
+  url: https://ieeeaccess.ieee.org/
+  color: "#00629b"
+"MTAP":
+  url: https://link.springer.com/journal/11042
+  color: "#2e7d32"
+"IMPROVE":
+  color: "#6a1b9a"
+"LIM":
+  color: "#b84d00"
+"arXiv":
+  url: https://arxiv.org/
+  color: "#b31b1b"
+"ICVS":
+  url: https://www.icvs.info/
+  color: "#8e24aa"
+"Preprint":
+  color: "#546e7a"
