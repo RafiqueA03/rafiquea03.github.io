@@ -101,6 +101,12 @@ jobs:
         run: |
           npm install -g purgecss
           purgecss -c purgecss.config.js
+      - name: Copy standalone project pages verbatim 📄
+        # words-to-hues/ is linked from the EACL 2027 paper and must be served byte-for-byte
+        # unchanged, so it is excluded from the Jekyll build (which would minify its JS).
+        run: |
+          cp -R words-to-hues _site/words-to-hues
+          diff -r words-to-hues _site/words-to-hues
       - name: Deploy 🚀
         if: github.event_name != 'pull_request'
         uses: JamesIves/github-pages-deploy-action@v4
