@@ -7,6 +7,7 @@ subtitle: PhD Student in Computer Vision & Colour Science at <a href='https://ww
 profile:
   align: right
   image: prof_pic.jpg
+  image_alt: Rafique Ahmed
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>London, United Kingdom</p>
